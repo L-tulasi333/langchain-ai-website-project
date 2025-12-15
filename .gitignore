@@ -1,0 +1,23 @@
+# Virtual environment
+Lib/
+Scripts/
+Include/
+pyvenv.cfg
+
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Streamlit
+.streamlit/
+
+# Generated files
+file.txt
+index.html
+
+# Zip files
+*.zip
+share/
